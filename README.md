@@ -1,0 +1,1 @@
+# JNSQ-Parallax-Continued-Texture-Fix
